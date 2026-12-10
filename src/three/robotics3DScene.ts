@@ -1092,7 +1092,7 @@ export function initRobotics3DScene(
   let lastTime = performance.now();
   let lastCanvasUpdate = 0;
   let lastHudSync = 0;
-  const pulsePhases = [0, 0, 0, 0, 0];
+  const pulsePhases: number[] = wireRoutes.map(() => 0);
 
   function afterDraw(cb: () => void) {
     const gl = renderer.getContext() as WebGL2RenderingContext;
