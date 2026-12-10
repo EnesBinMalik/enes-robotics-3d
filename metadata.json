@@ -1,0 +1,6 @@
+{
+  "name": "Enes-Robotics 3D — Hassas Step & Servo Motor Kontrol Laboratuvarı",
+  "description": "Enes Öztürk imzalı gerçek zamanlı 3D CNC ve robotik kol devre tasarım, elektronik düğüm çözücü ve Arduino C++ simülasyon laboratuvarı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
